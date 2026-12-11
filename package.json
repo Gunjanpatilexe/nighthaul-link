@@ -8,13 +8,16 @@
     "node": ">=26"
   },
   "scripts": {
-    "sync": "node scripts/sync.mjs",
+    "start": "node src/main.ts",
     "pretend": "node src/pretend.ts",
+    "sync": "node scripts/sync.mjs",
     "typecheck": "tsc --noEmit",
     "test": "node --test \"test/*.test.ts\"",
+    "build": "node scripts/package.mjs main nighthaul-link",
     "build:test": "node scripts/package.mjs pretend nighthaul-link-test"
   },
   "dependencies": {
+    "node-simconnect": "^4.2.1",
     "ws": "^8.23.1"
   },
   "devDependencies": {
